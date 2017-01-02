@@ -1,1 +1,1 @@
-Welcome to the R3-Web wiki!
+* How to [add new terrains](https://github.com/alexcroox/R3-Web/wiki/Adding-new-terrains)
