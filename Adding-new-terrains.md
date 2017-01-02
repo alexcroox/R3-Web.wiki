@@ -1,5 +1,3 @@
-# Adding support for new terrains
-
 R3 has an automated tiler which allows you to add new terrains that every user of R3 across all unit websites will immediately and automatically benefit from.
 
 ## Generating the terrain .png
