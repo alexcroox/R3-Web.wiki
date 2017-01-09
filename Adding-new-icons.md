@@ -9,7 +9,7 @@ To extract the correct vehicle icon from the game files follow these steps:
 `icon = "\A3\Drones_F\Air_F_Gamma\UAV_01\Data\UI\Map_UAV_01_CA.paa";` The key is the `.paa` file.
 3. Find the `.pbo` in the game files that contains this icon image. In the example above it would be in `Drones_F.pbo`.
 4. Extract the pbo with your favourite depbo tool and save the `.paa` to another folder somewhere.
-5. Repeat for any other icons you wish to convert, the next steps allows us to batch convert a folder of .paa's
+5. Repeat for any other icons you wish to convert, the next steps allow us to batch convert a folder of .paa's
 6. Download [Pal2PacE.exe](https://cl.ly/ihD5/Pal2PacE.zip). If you do not trust this exe you can find a copy in the Arma 3 tools.
 7. Move the Pal2PacE.exe into the same folder as your collection of extracted .paa files
 8. Run the following command from the terminal: `forfiles /p . /m *.paa /c "cmd /c Pal2PacE.exe -size=32 @file @fname.png"`
