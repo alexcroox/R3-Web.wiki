@@ -5,7 +5,8 @@ R3 has an automated vehicle icon colourizer which allows you to upload new vehic
 To extract the correct vehicle icon from the game files follow these steps:
 
 1. Find the vehicle in the 3D editor and after you have placed it right click -> view in config browser
-2. Look for the entry "icon" it will look something like this `icon = "\A3\Drones_F\Air_F_Gamma\UAV_01\Data\UI\Map_UAV_01_CA.paa";` The key is the `.paa` file.
+2. Look for the entry "icon" it will look something like this 
+`icon = "\A3\Drones_F\Air_F_Gamma\UAV_01\Data\UI\Map_UAV_01_CA.paa";` The key is the `.paa` file.
 3. Find the `.pbo` in the game files that contains this icon image. In the example above it would be in `Drones_F.pbo`.
 4. Extract the pbo with your favourite depbo tool and save the `.paa` to another folder somewhere.
 5. Repeat for any other icons you wish to convert, the next steps allows us to batch convert a folder of .paa's
