@@ -1,5 +1,7 @@
 Label data can be uploading to enhance the terrains uploaded to R3. Town, city, village, airport, dock labels can be overlaid onto the map to assist with AAR discussion and bearing.
 
+![https://cl.ly/ik3r/r3-compare.jpg](https://cl.ly/ik3r/r3-compare.jpg)
+
 ## Exporting terrain label data
 
 Getting the map label data is simple and requires no mods or existing missions to be loaded:
