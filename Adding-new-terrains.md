@@ -15,3 +15,5 @@ To extract the terrain's satellite imagery you must follow these steps exactly:
 ## Additional enhancements - town labels
 
 If you would like to enhance your terrain further, you can [follow simple instructions](https://github.com/alexcroox/R3-Web/wiki/How-to-add-terrain-label-data) to upload town labels to be overlaid on your map.
+
+![https://cl.ly/ik3r/r3-compare.jpg](https://cl.ly/ik3r/r3-compare.jpg)
