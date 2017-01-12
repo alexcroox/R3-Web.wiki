@@ -11,3 +11,7 @@ To extract the terrain's satellite imagery you must follow these steps exactly:
 5. After you see a quick flash of black text and check your C:/ drive for a `<terrainName>.emf` file
 6. Drag and drop the `.emf` file onto this [emf2png.exe](https://cl.ly/icIs/emf2png.exe.zip). If you don't trust that .exe feel free to download a copy yourself from [Bohemia Interactive here](http://store.steampowered.com/app/233800/) and find the EmfToPng.exe  (in Visitor 3 folder)
 7. Upload the resulting `.png` file the tool creates to https://titanmods.xyz/r3/tiler/ and leave the rest to us!
+
+## Additional enhancements - Town labels
+
+If you would like to enhance your terrain further, you can [follow simple instructions](https://github.com/alexcroox/R3-Web/wiki/How-to-add-terrain-label-data) to upload town labels to be overlaid on your map.
