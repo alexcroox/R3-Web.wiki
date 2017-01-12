@@ -7,6 +7,8 @@ Getting the map label data is simple and requires no mods or existing missions t
 1. Create a new mission in the editor on your terrain of choice, place a unit and click play
 2. After you have loaded into your character, press escape and paste the following into the `Debug console` text area:
 
+![https://cl.ly/ik74/Image%202017-01-12%20at%207.19.08%20PM.png](https://cl.ly/ik74/Image%202017-01-12%20at%207.19.08%20PM.png)
+
 ```
 diag_log "R3 POI Finder | Init";
 
