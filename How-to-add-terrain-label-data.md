@@ -50,7 +50,7 @@ null = [] spawn {
 
 ![https://cl.ly/ik74/Image%202017-01-12%20at%207.19.08%20PM.png](https://cl.ly/ik74/Image%202017-01-12%20at%207.19.08%20PM.png)
 
-3. Press `LOCAL EXEC` and that's it! You will now have the label data on your clipboard.
+3. Press `LOCAL EXEC` and that's it! You will now have the label data on your clipboard
 4. Go immediately to the R3 tiling website and paste the data into the box that appears after clicking `Missing label data` link next to your terrain
 
 ![https://cl.ly/ik4Y/Image%202017-01-12%20at%207.15.24%20PM.png](https://cl.ly/ik4Y/Image%202017-01-12%20at%207.15.24%20PM.png)
