@@ -50,7 +50,7 @@ null = [] spawn {
 };
 ```
 
-![https://d3vv6lp55qjaqc.cloudfront.net/items/0c0T2O0q0b3a002c4444/Image%202017-01-12%20at%207.19.08%20PM.png?X-CloudApp-Visitor-Id=220295)
+![https://d3vv6lp55qjaqc.cloudfront.net/items/0c0T2O0q0b3a002c4444/Image%202017-01-12%20at%207.19.08%20PM.png?X-CloudApp-Visitor-Id=220295](debug ss)
 
 3. Press `LOCAL EXEC` and that's it! You will now have the label data on your clipboard
 4. Go immediately to the [R3 tiling website](https://titanmods.xyz/r3/tiler) and paste the data into the box that appears after clicking `Missing town labels, add?` link next to your terrain
