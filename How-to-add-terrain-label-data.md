@@ -4,9 +4,7 @@ Label data can be uploaded to enhance the terrains uploaded to R3. Town, city, v
 
 ## Exporting terrain label data
 
-Getting the map label data is simple and requires no mods or existing missions to be loaded:
-
-*The code below requires you are running CBA*
+Getting the map label data is simple and only *requires CBA to be loaded*:
 
 1. Create a new mission in the editor on your terrain of choice, place a unit and click play
 2. After you have loaded into your character, press escape and `copy and paste` the following into the `Debug console` text area:
